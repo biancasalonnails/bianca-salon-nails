@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f3ef">
+  <title>Bianca Salon Nails | Reserva tu cita</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">B</span><span>BIANCA <small>SALON NAILS</small></span></a>
+    <a class="admin-link" href="#admin">Administración</a>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <div class="eyebrow">TU MOMENTO · TU ESTILO</div>
+      <h1>Un detalle para ti.<br><em>Una cita contigo.</em></h1>
+      <p>Reserva tu próximo momento de cuidado y belleza en Bianca Salon Nails.</p><p class="location-line">📍 <span id="location">Rivas, Nicaragua</span></p>
+      <div class="hero-note"><span class="sparkle">✦</span> Atención con cita previa</div>
+    </section>
+
+    <section class="booking-card" id="booking">
+      <div class="section-heading">
+        <div><span class="step">01 / SERVICIO</span><h2>¿Qué deseas reservar?</h2></div>
+        <p>Lunes a sábado<br>9:00 a. m. – 7:00 p. m.</p>
+      </div>
+      <div class="area-picker" id="areas"></div>
+      <label class="service-select">Servicio<select id="service" name="serviceId" required><option value="">Selecciona un servicio</option></select></label>
+      <div class="section-heading date-heading"><div><span class="step">02 / FECHA</span><h2>Elige tu día</h2></div><p>Selecciona una fecha disponible</p></div>
+      <div class="calendar-head">
+        <button class="arrow" id="prevMonth" aria-label="Mes anterior">‹</button>
+        <h3 id="monthLabel">Mes</h3>
+        <button class="arrow" id="nextMonth" aria-label="Mes siguiente">›</button>
+      </div>
+      <div class="calendar-grid weekdays">
+        <span>LU</span><span>MA</span><span>MI</span><span>JU</span><span>VI</span><span>SÁ</span><span>DO</span>
+      </div>
+      <div class="calendar-grid" id="calendar"></div>
+      <p class="hint">Los domingos no atendemos. Las fechas pasadas no están disponibles.</p>
+
+      <div class="section-heading time-heading">
+        <div><span class="step">03 / HORARIO</span><h2>Elige tu hora</h2></div>
+        <p id="selectedDateLabel">Selecciona una fecha</p>
+      </div>
+      <div class="slots" id="slots"><p class="empty">Selecciona una fecha para consultar disponibilidad.</p></div>
+      <label id="preferredTimeWrap" hidden>Hora preferida para maquillaje<input name="preferredTime" type="time" step="1800"></label>
+
+      <div class="section-heading form-heading">
+        <div><span class="step">04 / TUS DATOS</span><h2>Completa tu reserva</h2></div>
+      </div>
+      <form id="bookingForm">
+        <div class="form-grid">
+          <label>Nombre completo<input name="name" required maxlength="100" placeholder="Tu nombre"></label>
+          <label>Teléfono<input name="phone" required maxlength="40" placeholder="Tu número de contacto"></label>
+          <label class="full">Nota (opcional)<textarea name="notes" maxlength="500" rows="2" placeholder="Cuéntanos si tienes alguna preferencia"></textarea></label>
+        </div>
+        <div class="summary" id="summary">Selecciona fecha y hora para continuar.</div>
+        <button class="primary-btn" id="submitBooking" type="submit" disabled>Confirmar mi cita <span>↗</span></button>
+        <p class="form-message" id="bookingMessage" role="status"></p>
+      </form>
+    </section>
+
+    <section class="admin-card" id="admin">
+      <div class="section-heading">
+        <div><span class="step">ÁREA PRIVADA</span><h2>Panel de administración</h2></div>
+      </div>
+      <form id="loginForm" class="login-form">
+        <label>Contraseña de administración<input type="password" name="password" required placeholder="Contraseña"></label>
+        <button class="dark-btn" type="submit">Entrar</button>
+      </form>
+      <p class="form-message" id="loginMessage" role="status"></p>
+      <div id="adminPanel" hidden>
+        <div class="admin-toolbar"><h3>Reservas</h3><button class="text-btn" id="logoutBtn">Cerrar sesión</button></div>
+        <div id="bookingList"></div>
+      </div>
+    </section>
+  </main>
+  <footer>BIANCA SALON NAILS <span>·</span> Hecho para tu momento</footer>
+  <script src="/app.js"></script>
+</body>
+</html>
