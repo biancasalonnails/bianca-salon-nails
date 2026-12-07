@@ -1,86 +1,9 @@
 <!doctype html>
-<html lang="es">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8f3ef">
-  <title>Bianca Salon Nails | Reserva tu cita</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css">
-</head>
-<body>
-  <header class="topbar">
-    <a class="brand" href="#"><span class="brand-mark">B</span><span>BIANCA <small>SALON NAILS</small></span></a>
-    <a class="admin-link" href="#admin">Administración</a>
-  </header>
-
-  <main class="page">
-    <section class="hero">
-      <div class="eyebrow">TU MOMENTO · TU ESTILO</div>
-      <h1>Un detalle para ti.<br><em>Una cita contigo.</em></h1>
-      <p>Reserva tu próximo momento de cuidado y belleza en Bianca Salon Nails.</p><p class="location-line">📍 <span id="location">Rivas, Nicaragua</span></p>
-      <div class="hero-note"><span class="sparkle">✦</span> Atención con cita previa</div>
-    </section>
-
-    <section class="booking-card" id="booking">
-      <div class="section-heading">
-        <div><span class="step">01 / SERVICIO</span><h2>¿Qué deseas reservar?</h2></div>
-        <p>Lunes a sábado<br>9:00 a. m. – 7:00 p. m.</p>
-      </div>
-      <div class="area-picker" id="areas"></div>
-      <label class="service-select">Servicio<select id="service" name="serviceId" required><option value="">Selecciona un servicio</option></select></label>
-      <div class="section-heading date-heading"><div><span class="step">02 / FECHA</span><h2>Elige tu día</h2></div><p>Selecciona una fecha disponible</p></div>
-      <div class="calendar-head">
-        <button class="arrow" id="prevMonth" aria-label="Mes anterior">‹</button>
-        <h3 id="monthLabel">Mes</h3>
-        <button class="arrow" id="nextMonth" aria-label="Mes siguiente">›</button>
-      </div>
-      <div class="calendar-grid weekdays">
-        <span>LU</span><span>MA</span><span>MI</span><span>JU</span><span>VI</span><span>SÁ</span><span>DO</span>
-      </div>
-      <div class="calendar-grid" id="calendar"></div>
-      <p class="hint">Los domingos no atendemos. Las fechas pasadas no están disponibles.</p>
-
-      <div class="section-heading time-heading">
-        <div><span class="step">03 / HORARIO</span><h2>Elige tu hora</h2></div>
-        <p id="selectedDateLabel">Selecciona una fecha</p>
-      </div>
-      <div class="slots" id="slots"><p class="empty">Selecciona una fecha para consultar disponibilidad.</p></div>
-      <label id="preferredTimeWrap" hidden>Hora preferida para maquillaje<input name="preferredTime" type="time" step="1800"></label>
-
-      <div class="section-heading form-heading">
-        <div><span class="step">04 / TUS DATOS</span><h2>Completa tu reserva</h2></div>
-      </div>
-      <form id="bookingForm">
-        <div class="form-grid">
-          <label>Nombre completo<input name="name" required maxlength="100" placeholder="Tu nombre"></label>
-          <label>Teléfono<input name="phone" required maxlength="40" placeholder="Tu número de contacto"></label>
-          <label class="full">Nota (opcional)<textarea name="notes" maxlength="500" rows="2" placeholder="Cuéntanos si tienes alguna preferencia"></textarea></label>
-        </div>
-        <div class="summary" id="summary">Selecciona fecha y hora para continuar.</div>
-        <button class="primary-btn" id="submitBooking" type="submit" disabled>Confirmar mi cita <span>↗</span></button>
-        <p class="form-message" id="bookingMessage" role="status"></p>
-      </form>
-    </section>
-
-    <section class="admin-card" id="admin">
-      <div class="section-heading">
-        <div><span class="step">ÁREA PRIVADA</span><h2>Panel de administración</h2></div>
-      </div>
-      <form id="loginForm" class="login-form">
-        <label>Contraseña de administración<input type="password" name="password" required placeholder="Contraseña"></label>
-        <button class="dark-btn" type="submit">Entrar</button>
-      </form>
-      <p class="form-message" id="loginMessage" role="status"></p>
-      <div id="adminPanel" hidden>
-        <div class="admin-toolbar"><h3>Reservas</h3><button class="text-btn" id="logoutBtn">Cerrar sesión</button></div>
-        <div id="bookingList"></div>
-      </div>
-    </section>
-  </main>
-  <footer>BIANCA SALON NAILS <span>·</span> Hecho para tu momento</footer>
-  <script src="/app.js"></script>
-</body>
-</html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f8e8ed"><title>Bianca Salon Nails</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/styles.css"></head>
+<body><header class="topbar"><a class="brand" href="#"><span class="crown">♛</span><span>Bianca<small>SALON NAILS</small></span></a><nav><a href="#servicios">Servicios</a><a href="#galeria">Galería</a><a href="#booking">Solicitar cita</a><a href="#admin">Administración</a></nav></header>
+<main><section class="hero"><div class="hero-copy"><p class="eyebrow">BIENVENIDA A BIANCA SALON NAILS</p><h1>Un momento para ti.<br><em>Una belleza única.</em></h1><p>Cuidado, estilo y detalles hechos con dedicación.</p><a class="button" href="#booking">Solicitar una cita</a></div><div class="hero-art" aria-label="Decoración en tonos rosa"></div></section>
+<section class="section" id="servicios"><p class="eyebrow">LO QUE OFRECEMOS</p><h2>Nuestros servicios</h2><div class="service-cards"><article><span>✂</span><h3>Cabello</h3><p>Cuéntanos qué servicio deseas.</p></article><article><span>♡</span><h3>Manicura</h3><p>Especifica el trabajo que quieres realizar.</p></article><article><span>✧</span><h3>Pedicura</h3><p>Describe el servicio que necesitas.</p></article><article><span>❀</span><h3>Maquillaje</h3><p>Indica para qué ocasión lo necesitas.</p></article></div></section>
+<section class="section gallery-section" id="galeria"><p class="eyebrow">NUESTROS TRABAJOS</p><h2>Galería</h2><p class="intro">Una selección de trabajos de Bianca Salon Nails.</p><div id="galleryGrid" class="gallery-grid"><p class="muted">Próximamente compartiremos fotografías.</p></div></section>
+<section class="section booking" id="booking"><p class="eyebrow">AGENDA TU VISITA</p><h2>Solicitar una cita</h2><p class="intro">Propón el día y la hora que prefieres. La cita queda pendiente hasta que la confirmemos.</p><form id="bookingForm"><div class="form-grid"><label>Área<select name="category" required><option value="">Selecciona</option><option>Cabello</option><option>Manicura</option><option>Pedicura</option><option>Maquillaje</option></select></label><label>Servicio que deseas<input name="service" required maxlength="160" placeholder="Describe qué deseas realizar"></label><label>Nombre completo<input name="name" required maxlength="100"></label><label>Teléfono<input name="phone" required maxlength="40"></label><label>Fecha preferida<input name="date" id="date" type="date" required></label><label>Hora preferida<input name="time" type="time" required></label><label class="wide">Detalles adicionales (opcional)<textarea name="notes" rows="3" maxlength="700"></textarea></label></div><p class="hint">Los domingos también puedes enviar una solicitud especial, sujeta a confirmación.</p><button class="button" id="sendBooking">Enviar solicitud</button><p id="bookingMessage" class="message" role="status"></p></form></section>
+<section class="section admin" id="admin"><p class="eyebrow">ACCESO PRIVADO</p><h2>Administración</h2><form id="loginForm" class="login-form"><label>Contraseña de administración<input type="password" name="password" required></label><button class="button dark">Entrar</button></form><p id="loginMessage" class="message"></p><div id="adminPanel" hidden><div class="admin-head"><h3>Solicitudes de citas</h3><button id="logoutBtn" class="plain" type="button">Cerrar sesión</button></div><div id="bookingList"></div><hr><h3>Administrar galería</h3><form id="galleryForm" class="gallery-form"><label>Fotografía<input type="file" name="photo" accept="image/jpeg,image/png,image/webp,image/gif" required></label><label>Categoría<select name="category"><option>Cabello</option><option>Manicura</option><option>Pedicura</option><option>Maquillaje</option><option>Otros</option></select></label><label>Descripción<input name="caption" maxlength="120"></label><button class="button">Subir fotografía</button></form><p id="galleryMessage" class="message"></p><div id="adminGallery" class="gallery-grid"></div></div></section></main>
+<footer><strong>Bianca Salon Nails</strong><p>Del cuerpo de bomberos, dos cuadras al norte y media al oeste</p></footer><script src="/app.js"></script></body></html>
